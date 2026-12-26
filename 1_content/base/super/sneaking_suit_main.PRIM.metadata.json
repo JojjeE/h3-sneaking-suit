@@ -3,6 +3,9 @@
 	"type": "PRIM",
 	"references": [
 		"[unknown:/*/sneaking_suit_rig](bodypart).pc_bonerig",
-		{ "resource": "[unknown:/*/sneaking_suit_main.mi].pc_mi", "type": "normal" }
+		{
+			"resource": "[unknown:/*/sneaking_suit_main.mi].pc_mi",
+			"type": "normal"
+		}
 	]
 }

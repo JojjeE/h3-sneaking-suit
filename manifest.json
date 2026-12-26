@@ -3,11 +3,15 @@
 	"name": "ICA Sneaking Suit",
 	"description": "To show them age hasn't slowed you down one bit, use this cutting-edge stealth suit. Install it for Peacock or replace a tactical suit of your choice.",
 	"authors": ["Jojje"],
-	"version": "1.1.0",
-	"frameworkVersion": "3.0.0-rc.6",
+	"version": "2.0.0",
+	"frameworkVersion": "3.0.5",
 	"url": "https://github.com/JojjeE/h3-sneaking-suit",
-	"conditions": { "supportedGames": ["h3"] },
-	"data": { "contentFolders": ["1_content/base"] },
+	"conditions": {
+		"supportedGames": ["h3"]
+	},
+	"data": {
+		"contentFolders": ["1_content/base"]
+	},
 	"options": [
 		{
 			"id": "variant-color",
@@ -20,14 +24,18 @@
 					"name": "ICA Black",
 					"description": "Custom ICA black.",
 					"image": "icablack.jpg",
-					"data": { "contentFolders": ["2_patches/variant/ica"] }
+					"data": {
+						"contentFolders": ["2_patches/variant/ica"]
+					}
 				},
 				{
 					"id": "variant-color-gz-blue",
 					"name": "Ground Zeroes Blue",
 					"description": "Ground Zeroes-style blue with black features, green straps and yellow highlights.",
 					"image": "groundzeroesblue.jpg",
-					"data": { "contentFolders": ["2_patches/variant/gz"] }
+					"data": {
+						"contentFolders": ["2_patches/variant/gz"]
+					}
 				}
 			]
 		},
@@ -72,7 +80,9 @@
 					"id": "install-freedomfighters",
 					"name": "Freedom Phantom Suit",
 					"data": {
-						"contentFolders": ["2_patches/replace/freedomfighters"],
+						"contentFolders": [
+							"2_patches/replace/freedomfighters"
+						],
 						"blobFolders": ["blobs/freedomfighters"]
 					}
 				},
@@ -80,7 +90,9 @@
 					"id": "install-guerrillawetsuit",
 					"name": "Guerrilla Wetsuit",
 					"data": {
-						"contentFolders": ["2_patches/replace/guerrillawetsuit"],
+						"contentFolders": [
+							"2_patches/replace/guerrillawetsuit"
+						],
 						"blobFolders": ["blobs/guerrillawetsuit"]
 					}
 				},
@@ -96,7 +108,9 @@
 					"id": "install-tacticalgear",
 					"name": "Tactical Gear with Hunter's Hat",
 					"data": {
-						"contentFolders": ["2_patches/replace/tacticalgear"],
+						"contentFolders": [
+							"2_patches/replace/tacticalgear"
+						],
 						"blobFolders": ["blobs/tacticalgear"]
 					}
 				},
@@ -104,7 +118,9 @@
 					"id": "install-tacticalturtleneck",
 					"name": "Tactical Turtleneck",
 					"data": {
-						"contentFolders": ["2_patches/replace/tacticalturtleneck"],
+						"contentFolders": [
+							"2_patches/replace/tacticalturtleneck"
+						],
 						"blobFolders": ["blobs/tacticalturtleneck"]
 					}
 				},
@@ -112,7 +128,9 @@
 					"id": "install-tacticalwetsuit",
 					"name": "Tactical Wetsuit",
 					"data": {
-						"contentFolders": ["2_patches/replace/tacticalwetsuit"],
+						"contentFolders": [
+							"2_patches/replace/tacticalwetsuit"
+						],
 						"blobFolders": ["blobs/tacticalwetsuit"]
 					}
 				}

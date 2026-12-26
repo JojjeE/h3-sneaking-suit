@@ -24,7 +24,12 @@
 				{
 					"PatchPropertyValue": [
 						"m_eSoundFootwearType",
-						{ "Set": { "type": "EHM5SoundFootwearType", "value": "EFWT_RUBBER_BOOTS" } },
+						{
+							"Set": {
+								"type": "EHM5SoundFootwearType",
+								"value": "EFWT_RUBBER_BOOTS"
+							}
+						},
 						false
 					]
 				}

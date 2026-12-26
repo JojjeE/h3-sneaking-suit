@@ -11,14 +11,38 @@
 					"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
 					"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
 					"properties": {
-						"m_eActorType": { "type": "EActorType", "value": "eAT_Hitman" },
-						"m_eSoundFootwearType": { "type": "EHM5SoundFootwearType", "value": "EFWT_RUBBER_BOOTS" },
-						"m_aCharSets": { "type": "TArray<SEntityTemplateReference>", "value": ["feedb727c38fc4c7"] },
-						"m_sId": { "type": "ZGuid", "value": "5fe7d3ec-96be-4687-afcc-6906fc0a1096" },
-						"m_bCanCallForHelp": { "type": "bool", "value": true },
-						"m_sCommonName": { "type": "ZString", "value": "CHAR_Global_Hero_Sneaking_Suit_M" },
-						"m_sTitle": { "type": "ZString", "value": "Sneaking Suit" },
-						"m_eOutfitAICategory": { "type": "EOutfitAICategory", "value": "OAC_47NEWZEALAND" },
+						"m_eActorType": {
+							"type": "EActorType",
+							"value": "eAT_Hitman"
+						},
+						"m_eSoundFootwearType": {
+							"type": "EHM5SoundFootwearType",
+							"value": "EFWT_RUBBER_BOOTS"
+						},
+						"m_aCharSets": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["feedb727c38fc4c7"]
+						},
+						"m_sId": {
+							"type": "ZGuid",
+							"value": "5fe7d3ec-96be-4687-afcc-6906fc0a1096"
+						},
+						"m_bCanCallForHelp": {
+							"type": "bool",
+							"value": true
+						},
+						"m_sCommonName": {
+							"type": "ZString",
+							"value": "CHAR_Global_Hero_Sneaking_Suit_M"
+						},
+						"m_sTitle": {
+							"type": "ZString",
+							"value": "Sneaking Suit"
+						},
+						"m_eOutfitAICategory": {
+							"type": "EOutfitAICategory",
+							"value": "OAC_47NEWZEALAND"
+						},
 						"m_rNameTextResource": {
 							"type": "ZRuntimeResourceID",
 							"value": {
@@ -33,8 +57,14 @@
 								"type": "normal"
 							}
 						},
-						"m_bHeroDisguiseAvailable": { "type": "bool", "value": true },
-						"m_bIsHitmanSuit": { "type": "bool", "value": true }
+						"m_bHeroDisguiseAvailable": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bIsHitmanSuit": {
+							"type": "bool",
+							"value": true
+						}
 					}
 				}
 			]
@@ -48,7 +78,11 @@
 					"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keyword_foley_vr_outfit_rubbergloves.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keyword_foley_vr_outfit_rubbergloves.entitytemplate].pc_entityblueprint",
 					"properties": {
-						"m_rHolder": { "type": "SEntityTemplateReference", "value": "feede53c786921cc", "postInit": true }
+						"m_rHolder": {
+							"type": "SEntityTemplateReference",
+							"value": "feede53c786921cc",
+							"postInit": true
+						}
 					}
 				}
 			]
@@ -73,7 +107,11 @@
 					"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_suit47.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_suit47.entitytemplate].pc_entityblueprint",
 					"properties": {
-						"m_rHolder": { "type": "SEntityTemplateReference", "value": "feede53c786921cc", "postInit": true }
+						"m_rHolder": {
+							"type": "SEntityTemplateReference",
+							"value": "feede53c786921cc",
+							"postInit": true
+						}
 					}
 				}
 			]
@@ -105,7 +143,10 @@
 					"factory": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entityblueprint",
 					"properties": {
-						"m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["feede53c786921cc"] }
+						"m_aHolders": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["feede53c786921cc"]
+						}
 					}
 				}
 			]
@@ -119,7 +160,10 @@
 					"factory": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entityblueprint",
 					"properties": {
-						"m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["feede53c786921cc"] }
+						"m_aHolders": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["feede53c786921cc"]
+						}
 					}
 				}
 			]

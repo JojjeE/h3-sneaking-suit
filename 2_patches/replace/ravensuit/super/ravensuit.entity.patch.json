@@ -8,7 +8,12 @@
 				{
 					"PatchPropertyValue": [
 						"m_eSoundFootwearType",
-						{ "Set": { "type": "EHM5SoundFootwearType", "value": "EFWT_RUBBER_BOOTS" } },
+						{
+							"Set": {
+								"type": "EHM5SoundFootwearType",
+								"value": "EFWT_RUBBER_BOOTS"
+							}
+						},
 						false
 					]
 				}
@@ -20,7 +25,12 @@
 				{
 					"PatchPropertyValue": [
 						"m_eOutfitAICategory",
-						{ "Set": { "type": "EOutfitAICategory", "value": "OAC_47NEWZEALAND" } },
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_47NEWZEALAND"
+							}
+						},
 						false
 					]
 				}
